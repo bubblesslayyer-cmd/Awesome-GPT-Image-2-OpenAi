@@ -64,3 +64,5 @@ Got a prompt that pushes the boundaries of GPT Image 2?
 ## 📜 License & Ethics
 This project is licensed under **CC BY 4.0**. 
 *Note: These prompts are curated for educational and creative advancement. Please use AI responsibly and respect intellectual
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
